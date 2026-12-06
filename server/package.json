@@ -11,6 +11,6 @@
   "dependencies": {
     "express": "^5.2.1",
     "optionator": "^0.8.2",
-    "ws": "^6.2.4"
+    "ws": "^6.2.7"
   }
 }
